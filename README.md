@@ -29,3 +29,57 @@ CloudWatch, ELK Stack, Prometheus
 Version Control
 
 Git, GitHub
+
+📂 Featured Projects
+🚀 AWS Infrastructure Automation & CI/CD
+
+Terraform • GitHub Actions • Docker • Kubernetes (EKS)
+
+Built fully automated AWS infrastructure using Terraform with remote state (S3 + DynamoDB locking)
+
+Implemented CI/CD pipelines with GitHub Actions
+
+Containerized workloads with Docker and deployed to EKS
+
+Added monitoring and logging using CloudWatch and ELK
+➡️ Demonstrates real-world DevOps workflows and production-minded infrastructure design
+
+🔐 Secure Cloud Operations (In Progress)
+
+AWS • IAM • Logging • Monitoring
+
+IAM policy design and access control
+
+Centralized logging and alerting
+
+Security-conscious infrastructure automation
+
+🧠 How I Work
+
+Infrastructure as Code first
+
+Automation over manual processes
+
+Observability built in, not bolted on
+
+Calm, methodical incident response
+
+Clear documentation and repeatable patterns
+
+🎯 What I’m Focused On
+
+Scaling AWS environments safely
+
+Improving CI/CD reliability
+
+Cloud security best practices
+
+Kubernetes operations
+
+SRE and platform engineering patterns
+
+📫 Connect With Me
+
+GitHub: https://github.com/kipps2024
+
+LinkedIn: https://www.linkedin.com/in/eric-kipps/
